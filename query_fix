@@ -1,0 +1,6 @@
+def fix_query(error, query):
+    # basic correction logic
+    if "no such column" in error.lower():
+        return "SELECT * FROM jobs"
+    
+    return query
